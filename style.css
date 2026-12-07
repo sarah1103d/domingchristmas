@@ -7,3 +7,36 @@ main{max-width:1050px;margin:auto;padding:16px 20px 55px}.topline{display:flex;j
 .modal{position:fixed;inset:0;z-index:5;background:#03150fd9;display:grid;place-items:center;padding:18px;overflow:auto}.hidden{display:none}.modal-card{position:relative;width:min(620px,100%);max-height:92vh;overflow:auto;background:var(--cream);color:#20382c;border:3px solid var(--gold);border-radius:22px;padding:28px;box-shadow:0 20px 70px #0008}.close{position:absolute;right:15px;top:10px;border:0;background:transparent;font-size:2rem;color:#355442;cursor:pointer}.modal-kicker{color:#8c6b27;margin:0 35px 9px 0}.modal h2{font:700 clamp(1.7rem,5vw,2.4rem) 'Playfair Display',serif;margin:0 30px 12px 0;color:#17432f}.prompt{line-height:1.6;color:#415548;white-space:pre-line}.activity{margin-top:20px}.activity input,.activity textarea{width:100%;border:1px solid #b8c5b7;border-radius:11px;padding:13px;font:inherit;background:#fff}.activity textarea{min-height:110px;resize:vertical}.action{border:0;border-radius:999px;background:#174b36;color:#fff8e9;font:700 .95rem 'DM Sans';padding:12px 19px;margin-top:12px;cursor:pointer}.action:disabled{opacity:.5}.save-status{font-size:.8rem;color:#58715e;margin-top:12px;min-height:18px}.photo{width:100%;max-height:300px;object-fit:contain;background:#e8eee5;border-radius:12px;margin:8px 0}.photo-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo-row img{width:100%;height:180px;object-fit:cover;border-radius:12px;background:#e8eee5}.caption{font-size:.78rem;color:#65786a;text-align:center;margin:4px 0 10px}.choice-list{display:grid;gap:10px}.choice{width:100%;text-align:left;padding:14px;border:1px solid #9cad9d;border-radius:12px;background:#fff;color:#244333;font:600 1rem 'DM Sans';cursor:pointer}.choice.selected{background:#dcebdd;border:2px solid #28704b}.wheel{width:min(290px,80vw);aspect-ratio:1;border-radius:50%;margin:12px auto;background:conic-gradient(#a83b35 0 20%,#e7c879 20% 40%,#236347 40% 60%,#d89b55 60% 80%,#426c8a 80%);border:7px solid #f1d88e;display:grid;place-items:center;position:relative;box-shadow:0 5px 15px #0002}.wheel:before{content:"";position:absolute;top:-18px;border-left:12px solid transparent;border-right:12px solid transparent;border-top:0;border-bottom:25px solid #a83b35}.wheel span{font-weight:800;text-align:center;max-width:70%;color:white;text-shadow:0 1px 3px #000;transform:rotate(var(--rot,0deg))}.wheel.spin{animation:spin 2.2s cubic-bezier(.15,.7,.1,1) forwards}@keyframes spin{to{transform:rotate(1500deg)}}.slider{width:100%;accent-color:#236347;margin:20px 0}.range-value{text-align:center;font:800 2.5rem 'Playfair Display';color:#236347}.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.memory-card{min-height:74px;border:0;border-radius:10px;background:#1e563d;color:#fff3d4;font-weight:700;cursor:pointer;padding:7px}.memory-card.flipped,.memory-card.matched{background:#e8d59c;color:#234332}.draw{width:100%;height:220px;border:2px dashed #91a58e;border-radius:12px;background:#fff;touch-action:none;display:block}.small-note{font-size:.75rem;color:#687b6b}.love{white-space:pre-line;background:#fff;border-left:4px solid #bd6555;border-radius:8px;padding:18px;line-height:1.75;color:#385341}.video-link{display:inline-block;color:#174b36;font-weight:700;margin:12px 0}
 @media(max-width:650px){.calendar{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.door{min-height:104px;padding:8px}.door .number{font-size:1.9rem}.hero{padding-top:38px}.modal-card{padding:24px 19px}.memory-grid{grid-template-columns:repeat(3,1fr)}.photo-row img{height:130px}}
 @media(min-width:900px){.calendar{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#password-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: #173d30;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  text-align: center;
+}
+
+#password-screen input,
+#password-screen button {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+#password-screen button {
+  cursor: pointer;
+  background: #e7c77b;
+  color: #173d30;
+  font-weight: bold;
+}
+
+#password-error {
+  color: #ffb3b3;
+}
