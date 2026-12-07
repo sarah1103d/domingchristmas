@@ -13,7 +13,7 @@ window.CALENDAR_CONFIG = {
   // À compléter après avoir créé ton Google Sheet et déployé le script :
   // laisse vide pour désactiver la sauvegarde en ligne.
   googleAppsScriptUrl: "https://script.google.com/macros/s/AKfycbw7NKn4LO0gPg7JBlIivmEL_JkZ2_AyvhMW8u_482xHIzslmvG7NRgc3j3g8x9OJUHp/exec",
-  accessCode: "SarahTaBossLaQueen",
+  accessCode: "SarahTaBossLaQueen",sitePassword: "SarahTaboss",
   activities: [
 
 
