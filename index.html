@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c2d">
+  <title>Jungle Christmas 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="hero">
+    <div class="eyebrow">✦ ÉDITION TRÈS PRIVÉE · DÉCEMBRE 2026 ✦</div>
+    <h1 id="main-title">Jungle Christmas</h1>
+    <p id="intro">25 cases, 25 surprises… et un Domingo à mettre à l’épreuve 🐒</p>
+    <div class="progress-wrap">
+      <div class="progress-label"><span id="progress-text">0 / 25 surprises découvertes</span><span>🎁</span></div>
+      <div class="progress"><span id="progress-bar"></span></div>
+    </div>
+  </header>
+  <main>
+    <div class="topline"><span>LE CALENDRIER</span><span id="today-label"></span></div>
+    <section id="calendar" class="calendar" aria-label="Calendrier de l'Avent"></section>
+    <p class="footnote">Les cases s’ouvrent à partir de leur date. Pas de triche, Domingo. 👀</p>
+  </main>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="close" id="close" aria-label="Fermer">×</button>
+      <div class="modal-kicker" id="modal-kicker">SURPRISE DU JOUR</div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-prompt" class="prompt"></p>
+      <div id="activity"></div>
+      <div id="save-status" class="save-status" aria-live="polite"></div>
+    </div>
+  </div>
+  <footer>Fait avec beaucoup trop d’amour, quelques private jokes et une pointe de jungle. 💚</footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
