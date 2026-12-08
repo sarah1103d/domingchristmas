@@ -25,7 +25,7 @@ window.CALENDAR_CONFIG = {
 
     {day:2,type:"text",title:"Domingvinette",prompt:"Tu m'utilises comme boîte de nuit. Je sers aussi pour pimenter tes ébats sauf quand 🎺. On a vécu les meilleurs voyages ensemble. Qui suis-je ?"},
 
-   {day:3,type:"text",title:" Mitsuri x Obanai ",prompt:"Je veux que tu cites ne chose positive sur moi, une sur toi et une sur notre relation (mais pas un truc bateau du type « t’es belle », « tu ken bien » ou « on s’entend bien »)."},
+   {day:3,type:"text",title:" Mitsuri x Obanai ",prompt:"Je veux que tu cites ne chose positive sur moi, une sur toi et une sur notre relation (mais pas un truc bateau). Fairplay : je le fais aussi. Je suis une femme fantastique 😎 J'aime bien ton odeur corporel et j'aime trop qu'on puisse discuter et avoir des délires sur tout."},
 
     {day:4,type:"text",title:"Domingdrole",prompt:"Raconte-moi une anecdote drôle, tant que je suis pas satisfaite tu continues🤭"},
 
