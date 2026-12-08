@@ -1,6 +1,6 @@
 
 
-const ACCESS_CODE = "SarahTaBossLaQueen";
+const accessCode = "SarahTaBossLaQueen";
 const SPREADSHEET_ID = "1TpQGbjrPhIpm72_WC8oonXEZrEpZeQwXGYTWaLa9TAM";
 
 // Récupère directement le Google Sheets et crée la feuille si nécessaire
