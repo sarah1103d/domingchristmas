@@ -41,7 +41,7 @@ window.CALENDAR_CONFIG = {
     {day:9,type:"photo-answer",title:"Vice versa",prompt:"Remémore toi le problème sur cette photo 😭",image:"photos/vice-versa.jpg",caption:"L’image mystère"},
 
 
-    {day:10,type:"draw",title:"Vroum Vroum : à quand le swap twerk sur 🚗",prompt:"Nomme notre enfant et dessine-le"},
+    {day:10,type:"draw",title:"Vroum Vroum : à quand le snap twerk sur 🚗",prompt:"Nomme notre enfant et dessine-le"},
 
 
     {day:11,type:"text",title:"DNB? Bruits de portes? Katy Perry?",prompt:"Celle-là est un peu hard. Tu dois te souvenir de la première musique que tu m’as dit d’écouter au WEI quand tu voulais me mettre à la tech. Indice : genre electro."},
@@ -68,25 +68,25 @@ window.CALENDAR_CONFIG = {
 
   {day:18,type:"text-photo",title:"Hachi michi michi",prompt:"Je veux voir un chat ! Tu dois prendre en photo un chat (tu as le droit d’être créatif 👀). Qu’est-ce qu’on définit comme un domingcat, après tout ? À réfléchir…",image:"photos/chat.jpg",caption:"Preuve officielle de l’existence du domingcat."},
 
-    {day:19,type:"mission",title:"Un peu de bêtises aussi...",prompt:" Ta mission : me faire des enfants 👀 Tu as 2 h. En vrai, ta mission est de réussir à m’exciter aujourd'hui."},
+    {day:19,type:"mission",title:"Un peu de bêtises aussi...",prompt:" Ta mission : me faire des enfants 👀 Tu as 2 h. En vrai, ta mission est de réussir à m’exciter aujourd'hui.👀"},
 
 
 
-    {day:20,type:"text",title:"Gros bête",prompt:"Quelle est la chose la plus débile que j’ai pu faire dont tu te souviens ?"},
+    {day:20,type:"text",title:"Gros bête 🤪",prompt:"Quelle est la chose la plus débile que j’ai pu faire dont tu te souviens ?"},
 
 
-    {day:21,type:"text",title:"Un n'ours avec un grand coeur",prompt:"Un truc que tu as pu faire pour moi et qui tu penses m’a vraiment fait plaisir."},
-
-
-
-    {day:22,type:"text",title:"Parfois tu as des qualités🥸",prompt:"Qu’est-ce que tu penses que j’aime le plus chez toi ?"},
-
-
-    {day:23,type:"two-photos",title:"Domingpee",prompt:"Quelle aventure est commune à ces deux instants?",image1:"photos/toit-em.jpg",image2:"photos/balade-montagne.jpg",caption1:"Toit EM",caption2:"Balade dans les Vosges"},
+    {day:21,type:"text",title:"Un n'ours avec un grand coeur",prompt:"Un truc que tu as pu faire pour moi et qui tu penses m’a vraiment fait plaisir. (y en a beaucoup hihi)"},
 
 
 
-    {day:24,type:"text",title:"Digne des meilleurs réalisateurs de film de Q",prompt:"Quelle est la meilleure vidéo et le meilleur endroit où on l’a fait 🤭"},
+    {day:22,type:"text",title:"Parfois tu as des qualités 🥸",prompt:"Qu’est-ce que tu penses que j’aime le plus chez toi ? (ton énorme queuque ? peutetre bien? Non...😩)"},
+
+
+    {day:23,type:"two-photos",title:"Domingpee",prompt:"Quelle aventure est commune à ces deux instants? 💧",image1:"photos/toit-em.jpg",image2:"photos/balade-montagne.jpg",caption1:"Toit EM",caption2:"Balade dans les Vosges"},
+
+
+
+    {day:24,type:"text",title:"Digne des meilleurs réalisateurs de film de Q",prompt:"Quelle est la meilleure vidéo et le meilleur endroit où on l’a fait 🤭 Qu'est ce que j'aime te chauffer dans le bus (ou dehors) c'est rigolo 😼"},
 
 
     {day:25,type:"love",title:"Joyeux Noël mon chat",prompt:"Le dernier cadeau 🥳🎄",message:"Je te souhaite un joyeux noël bouille d'ange. T'es tout mignon avec tout plein de qualités même si t'es un peu bêbête parfois :) Je peux pas t'offrir tes petits chocolats annuels mais j'espère que ça t'aura quand même fait un peu plaisir ! Va réclamer ta nude auprès de la mère Noël. Bisoussss"}
