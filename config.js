@@ -23,7 +23,7 @@ window.CALENDAR_CONFIG = {
     {day:1,type:"text",title:"Baguette magique🪄",prompt: "Rébus : mon premier est une note de musique. Mon deuxième est la première syllabe de minette. Mon troisième est le mâle de quelle. Mon tout fait des merveilles. Qui suis-je?  À toi de jouer : écris ta réponse ici."},
 
 
-    {day:2,type:"text",title:"Domingvinette",prompt:"Tu m'utilises comme boîte de nuit. Je sers aussi pour pimenter tes ébats sauf quand 🎺. On a vécu les meilleurs voyages ensemble. Qui suis-je ?"},
+    {day:2,type:"text",title:"Domiquiz",prompt:"Tu m'utilises comme boîte de nuit. Je sers aussi pour pimenter tes ébats sauf quand 🎺. On a vécu les meilleurs voyages ensemble. Qui suis-je ?"},
 
    {day:3,type:"text",title:" Mitsuri x Obanai ",prompt:"Je veux que tu cites une chose positive sur moi, une sur toi et une sur notre relation (mais pas un truc bateau). Fairplay : je le fais aussi. Je suis une femme fantastique 😎 J'aime bien ton odeur corporel et j'aime trop qu'on puisse discuter et avoir des délires sur tout."},
 
