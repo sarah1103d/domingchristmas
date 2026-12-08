@@ -340,8 +340,11 @@ case "wheel":{
       label.textContent=option;
 
       const angle=i*slice+slice/2;
-      label.style.setProperty("--label-angle",angle+"deg");
-      label.style.setProperty("--label-counter-angle",-angle+"deg");
+      const radius=72;
+      const radians=(angle-90)*Math.PI/180;
+
+     label.style.left=`${145+radius*Math.cos(radians)}px`;
+     label.style.top=`${145+radius*Math.sin(radians)}px`;
 
       w.append(label);
     });
