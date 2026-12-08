@@ -33,7 +33,7 @@ window.CALENDAR_CONFIG = {
 
     {day:6,type:"wheel",title:"Roulette de ton cadeau de Noël",prompt:"Tourne la roue, ce sera ton kdo de Noël 🎁",options:["Mon cul","10 coups de fouet","Ma bite","Un bisou","Moi 🥰"]},
 
-    {day:7,type:"text",title:"Linkette sous piment🌶️",prompt:"Quelle est la Sarah passion Zelda qui rend fou le Domingo ?🦌 Ca n'a aucun rapport avec le titre 🤣 mais c'est quand tu te mouais parce qu'il était nu mon link"},
+    {day:7,type:"text",title:"Linkette sous piment🌶️",prompt:"Quelle est la Sarah passion Zelda qui rend fou le Domingo ?🦌 Ca n'a aucun rapport avec le titre 🤣 mais c'est quand tu te moquais parce qu'il était nu mon link"},
 
     {day:8,type:"choice",title:"Flipette?",prompt:"À ton avis, qu’est-ce qui me fait le plus hurler ?",options:["Axel au lit","Les koils"]},
 
