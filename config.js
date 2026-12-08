@@ -31,7 +31,7 @@ window.CALENDAR_CONFIG = {
 
     {day:5,type:"text",title:"Grenoble",prompt:"Est-ce qu'on se rappelle du moment mémorable où je devais venir à Grenoble et j'ai pas pu😭La honte mdr mais c'est ok j'étais venue la semaine d'après pendant 5jours."},
 
-    {day:6,type:"wheel",title:"Roulette de ton cadeau de Noël",prompt:"Tourne la roue et accepte ton destin. 🎁",options:["Mon cul","10 coups de fouet","Ma bite","Un bisou","Moi 🥰"]},
+    {day:6,type:"wheel",title:"Roulette de ton cadeau de Noël",prompt:"Tourne la roue, ce sera ton kdo de Noël 🎁",options:["Mon cul","10 coups de fouet","Ma bite","Un bisou","Moi 🥰"]},
 
     {day:7,type:"text",title:"Linkette sous piment🌶️",prompt:"Quelle est la Sarah passion Zelda qui rend fou le Domingo ?🦌 Ca n'a aucun rapport avec le titre 🤣 mais c'est quand tu te mouais parce qu'il était nu mon link"},
 
