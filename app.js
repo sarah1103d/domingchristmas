@@ -316,27 +316,68 @@ function build(x){
   break;
  }
 
- case "wheel":{
+ 
+case "wheel":{
   const w=document.createElement("div");
   w.className="wheel";
+
+  const options=Array.isArray(x.options)?x.options:[];
+  const colors=["#a83b35","#e7c879","#236347","#d89b55","#426c8a"];
+
   const s=document.createElement("span");
+  s.className="wheel-center";
   s.textContent="TOURNE !";
   w.append(s);
+
+  if(options.length===0){
+    s.textContent="Aucune option";
+  }else{
+    const slice=360/options.length;
+
+    options.forEach((option,i)=>{
+      const label=document.createElement("span");
+      label.className="wheel-label";
+      label.textContent=option;
+
+      const angle=i*slice+slice/2;
+      label.style.setProperty("--label-angle",angle+"deg");
+      label.style.setProperty("--label-counter-angle",-angle+"deg");
+
+      w.append(label);
+    });
+
+    const gradient=options.map((_,i)=>
+      `${colors[i%colors.length]} ${i*slice}deg ${(i+1)*slice}deg`
+    ).join(",");
+
+    w.style.background=`conic-gradient(${gradient})`;
+  }
+
   activity.append(w);
+
   let spun=false;
+
   button("Faire tourner la roue",()=>{}).onclick=()=>{
-   if(spun)return;
-   spun=true;
-   w.classList.add("spin");
-   setTimeout(()=>{
-    const result=x.options[Math.floor(Math.random()*x.options.length)];
-    s.textContent=result;
-    s.style.setProperty("--rot","0deg");
-    button("Je prends mon cadeau 🎁",()=>save({result}));
-   },2300);
+    if(spun||options.length===0)return;
+    spun=true;
+
+    const winnerIndex=Math.floor(Math.random()*options.length);
+    const result=options[winnerIndex];
+    const centerAngle=winnerIndex*(360/options.length)+(180/options.length);
+
+    w.style.setProperty("--spin-angle",(1800-centerAngle)+"deg");
+    w.classList.add("spin");
+
+    setTimeout(()=>{
+      s.textContent=result;
+      s.classList.add("winner");
+      button("Je prends mon cadeau 🎁",()=>save({result}));
+    },2300);
   };
+
   break;
- }
+}
+
 
  case "slider":{
   const v=document.createElement("div");
