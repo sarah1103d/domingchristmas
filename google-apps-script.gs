@@ -1,9 +1,11 @@
 
-const ACCESS_CODE = "SarahTaBossLaQueen";
 
-// Récupère la feuille et la crée si nécessaire
+const ACCESS_CODE = "SarahTaBossLaQueen";
+const SPREADSHEET_ID = "1TpQGbjrPhIpm72_WC8oonXEZrEpZeQwXGYTWaLa9TAM";
+
+// Récupère directement le Google Sheets et crée la feuille si nécessaire
 function getResponseSheet() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
   let sheet = ss.getSheetByName("Réponses");
 
   if (!sheet) {
