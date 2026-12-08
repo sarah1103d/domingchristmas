@@ -89,6 +89,6 @@ window.CALENDAR_CONFIG = {
     {day:24,type:"text",title:"Digne des meilleurs réalisateurs de film de Q",prompt:"Quelle est la meilleure vidéo et le meilleur endroit où on l’a fait 🤭"},
 
 
-    {day:25,type:"love",title:"Joyeux Noël mon chat",prompt:"Le dernier cadeau 🥳🎄",message:"Je te souhaite un joyeux noël bouille d'ange. T'es tout mignon avec tout plein de qualités même si t'es un peu bêbête parfois :) Je peux pas t'offrir tes petits chocolats annuels mais j'espère que ça t'aura quand même fait un peu plaisir ! Bisoussss"}
+    {day:25,type:"love",title:"Joyeux Noël mon chat",prompt:"Le dernier cadeau 🥳🎄",message:"Je te souhaite un joyeux noël bouille d'ange. T'es tout mignon avec tout plein de qualités même si t'es un peu bêbête parfois :) Je peux pas t'offrir tes petits chocolats annuels mais j'espère que ça t'aura quand même fait un peu plaisir ! Va réclamer ta nude auprès de la mère Noël. Bisoussss"}
   ]
 };
