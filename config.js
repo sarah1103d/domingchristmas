@@ -29,7 +29,7 @@ window.CALENDAR_CONFIG = {
 
     {day:4,type:"text",title:"Domingdrole",prompt:"Raconte-moi une anecdote drôle, tant que je suis pas satisfaite tu continues🤭"},
 
-    {day:5,type:"text",title:"Grenoble",prompt:"Est-ce qu'on se rappelle du moment mémorable où je devais venir à Grenoble et j'ai pas pu😭La honte mdr mais c'est ok j'étais venue la semaine d'après pendant 5jours."},
+    {day:5,type:"text",title:"Grenoble",prompt:"Est-ce qu'on se rappelle du moment mémorable où je devais venir à Grenoble et que j'ai pas pu😭La honte mdr mais c'est ok j'étais venue la semaine d'après pendant 5jours."},
 
     {day:6,type:"wheel",title:"Roulette de ton cadeau de Noël",prompt:"Tourne la roue, ce sera ton kdo de Noël 🎁",options:["Mon cul","10 coups de fouet","Ma bite","Un bisou","Moi 🥰"]},
 
