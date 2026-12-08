@@ -47,7 +47,7 @@ window.CALENDAR_CONFIG = {
     {day:11,type:"text",title:"DNB? Bruits de portes? Katy Perry?",prompt:"Celle-là est un peu hard. Tu dois te souvenir de la première musique que tu m’as dit d’écouter au WEI quand tu voulais me mettre à la tech. Indice : genre electro."},
 
 
-    {day:12,type:"text",title:"Un souvenir à garder",prompt:"Remémore-toi un moment ou souvenir qu’on a passé ensemble et que tu as vraiment aimé."},
+    {day:12,type:"text",title:"Un souvenir à garder",prompt:"Remémore-toi un moment ou souvenir qu’on a passé ensemble et que tu as vraiment aimé. Perso, c'est soit le jour de la luge d'été ou la japan touch. Et hors acti, un bon repas into anime (pizza + demon slayer à Centrale) ou jouer à la switch avec de l'alcool."},
 
 
     {day:13,type:"choice",title:"Le Domingenté",prompt:"Quel est ton surnom préféré ? (Me tue pas stp)",options:["Bencher fou","Drifter fou","Cramimiche"]},
